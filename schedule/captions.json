@@ -1,0 +1,47 @@
+{
+ "2.4.2": {
+  "file": "2.4.2_percent_change_discount_vat_v3.mp4",
+  "ig": "Removing VAT from a price? Most people get it wrong. 👇\n\n✅ % change = (new − old) ÷ old\n✅ Discount: price × (1 − discount)\n✅ Add VAT: price × 1.05\n✅ Remove VAT: total ÷ 1.05 (not −5%!)\n\n💬 What VAT rate do you use where you live? Comment below!\n\nLesson 2.4.2 · % change, discount & VAT 🏷️\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Removing VAT from a price? Most people get it wrong. 👇\n\n✅ % change = (new − old) ÷ old\n✅ Discount: price × (1 − discount)\n✅ Add VAT: price × 1.05\n✅ Remove VAT: total ÷ 1.05 (not −5%!)\n\n💬 What VAT rate do you use where you live? Reply below!"
+ },
+ "2.4.3": {
+  "file": "2.4.3_markup_vs_margin_v3.mp4",
+  "ig": "Want a 25% margin? Adding 25% to the cost won't get you there. 👇\n\n✅ Profit = price − cost\n✅ Markup = profit ÷ cost (80 → 100 = 25%)\n✅ Margin = profit ÷ price (= 20%)\n✅ Real 25% margin: cost ÷ 0.75\n\n💬 Do you price with markup or margin? Comment below!\n\nLesson 2.4.3 · Markup vs margin 💰\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Want a 25% margin? Adding 25% to the cost won't get you there. 👇\n\n✅ Profit = price − cost\n✅ Markup = profit ÷ cost (80 → 100 = 25%)\n✅ Margin = profit ÷ price (= 20%)\n✅ Real 25% margin: cost ÷ 0.75\n\n💬 Do you price with markup or margin? Reply below!"
+ },
+ "2.4.4": {
+  "file": "2.4.4_running_totals_v3.mp4",
+  "ig": "Want to see your sales add up, day by day? 👇\n\n✅ =SUM($B$2:B2) in the first row\n✅ $ locks the start, the end grows\n✅ Fill down: 100 → 300 → 450 → 750 → 1,000\n✅ Safer than =C2+B3 (no #REF!)\n\n💬 Do you track your daily sales in Excel? Comment yes or no!\n\nLesson 2.4.4 · Running totals 📈\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Want to see your sales add up, day by day? 👇\n\n✅ =SUM($B$2:B2) in the first row\n✅ $ locks the start, the end grows\n✅ Fill down: 100 → 300 → 450 → 750 → 1,000\n✅ Safer than =C2+B3 (no #REF!)\n\n💬 Do you track your daily sales in Excel? Reply yes or no!"
+ },
+ "2.5.1": {
+  "file": "2.5.1_formulas_across_sheets_v3.mp4",
+  "ig": "Want a summary sheet that updates by itself? 👇\n\n✅ Type = then click the other sheet's cell\n✅ =January!B10 → sheet ! cell\n✅ Spaces in the name? Excel adds ' ' quotes\n✅ Change January, Summary updates\n\n💬 How many sheets are in your biggest Excel file? Comment below!\n\nLesson 2.5.1 · Formulas across sheets 🔗\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Want a summary sheet that updates by itself? 👇\n\n✅ Type = then click the other sheet's cell\n✅ =January!B10 → sheet ! cell\n✅ Spaces in the name? Excel adds ' ' quotes\n✅ Change January, Summary updates\n\n💬 How many sheets are in your biggest Excel file? Reply below!"
+ },
+ "2.5.2": {
+  "file": "2.5.2_3d_sum_v3.mp4",
+  "ig": "12 month sheets and you need the year total? One formula. 👇\n\n✅ =SUM(January:December!B10)\n✅ Click Jan tab, Shift + click Dec tab\n✅ Same layout on every sheet\n✅ Sheets in between are counted too\n\n💬 Do you keep one sheet for every month? Comment below!\n\nLesson 2.5.2 · 3D SUM 🧊\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "12 month sheets and you need the year total? One formula. 👇\n\n✅ =SUM(January:December!B10)\n✅ Click Jan tab, Shift + click Dec tab\n✅ Same layout on every sheet\n✅ Sheets in between are counted too\n\n💬 Do you keep one sheet for every month? Reply below!"
+ },
+ "2.5.3": {
+  "file": "2.5.3_named_ranges_v3.mp4",
+  "ig": "Which is easier to read: =B2*$E$1 or =B2*VatRate? 👇\n\n✅ Click a cell, type a name in the Name Box\n✅ =B2*VatRate reads like English\n✅ Names are always locked, like $\n✅ =SUM(Prices) for a whole range\n✅ Ctrl + F3 opens Name Manager\n\n💬 Do you use names in your formulas? Comment yes or no!\n\nLesson 2.5.3 · Named ranges 🏷️\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Which is easier to read: =B2*$E$1 or =B2*VatRate? 👇\n\n✅ Click a cell, type a name in the Name Box\n✅ =B2*VatRate reads like English\n✅ Names are always locked, like $\n✅ =SUM(Prices) for a whole range\n✅ Ctrl + F3 opens Name Manager\n\n💬 Do you use names in your formulas? Reply yes or no!"
+ },
+ "2.6.1": {
+  "file": "2.6.1_excel_errors_v3.mp4",
+  "ig": "#DIV/0! #N/A #REF! What do Excel errors actually mean? 👇\n\n✅ #DIV/0! dividing by an empty cell\n✅ #N/A value not found\n✅ #VALUE! text where a number should be\n✅ #REF! a deleted cell\n✅ #NAME? a typo\n✅ #SPILL! something in the way\n\n💬 Which Excel error do you see the most? Comment below!\n\nLesson 2.6.1 · Excel errors explained ⚠️\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "#DIV/0! #N/A #REF! What do Excel errors actually mean? 👇\n\n✅ #DIV/0! dividing by an empty cell\n✅ #N/A value not found\n✅ #VALUE! text where a number should be\n✅ #REF! a deleted cell\n✅ #NAME? a typo\n✅ #SPILL! something in the way\n\n💬 Which Excel error do you see the most? Reply below!"
+ },
+ "2.6.2": {
+  "file": "2.6.2_tracing_formulas_v3.mp4",
+  "ig": "A number looks wrong? Let Excel show you where it comes from. 👇\n\n✅ Trace Precedents: which cells a formula uses\n✅ Trace Dependents: which cells use it\n✅ Remove Arrows to clean up\n✅ Ctrl + ` shows every formula\n\n💬 Have you ever used Trace Precedents? Comment yes or no!\n\nLesson 2.6.2 · Tracing formulas 🔍\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "A number looks wrong? Let Excel show you where it comes from. 👇\n\n✅ Trace Precedents: which cells a formula uses\n✅ Trace Dependents: which cells use it\n✅ Remove Arrows to clean up\n✅ Ctrl + ` shows every formula\n\n💬 Have you ever used Trace Precedents? Reply yes or no!"
+ },
+ "2.6.3": {
+  "file": "2.6.3_evaluate_formula_v3.mp4",
+  "ig": "Formula giving the wrong answer? Watch Excel solve it, step by step. 👇\n\n✅ Formulas tab → Evaluate Formula\n✅ The underlined part is solved next\n✅ =B2*(1-C2)+D2 → 100*0.9+5 → 95\n✅ Bonus: select a part + F9, then Esc\n\n💬 Which Excel formula always confuses you? Comment below!\n\nLesson 2.6.3 · Evaluate Formula 🧩\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Formula giving the wrong answer? Watch Excel solve it, step by step. 👇\n\n✅ Formulas tab → Evaluate Formula\n✅ The underlined part is solved next\n✅ =B2*(1-C2)+D2 → 100*0.9+5 → 95\n✅ Bonus: select a part + F9, then Esc\n\n💬 Which Excel formula always confuses you? Reply below!"
+ }
+}
