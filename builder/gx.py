@@ -258,7 +258,8 @@ var FADE={FADE};
         a = ss.resample_poly(a, sr, r).astype(np.float32)
         o = int((starts[k] + 0.4) * sr)
         mix[o:o + len(a)] += a[:len(mix) - o]
-    mix += bgm(len(mix), sr)
+    import bgm4
+    mix += bgm4.bgm(len(mix), sr, level=0.07)
     mix = mix / max(1e-9, np.abs(mix).max()) * 0.89
     sf.write(f'{out}/audio.wav', np.stack([mix, mix], 1), sr)
     final = f'{out}/green.xlsx_{L.CODE}_{L.SLUG}.mp4'
