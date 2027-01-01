@@ -185,7 +185,7 @@ def build(path, mode):
     fjs = ',\n'.join('[' + (f'mk({json.dumps(fn)})' if fn else 'null') + f',{o},{k}]' for fn, o, k in fns)
     html = f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>{BASE_CSS}</style>{getattr(L, "CSS", "")}</head><body>
 <div class="bg"></div>
-<div class="hdr"><div class="brand"><div class="lg">{LOGO(56)}</div>green.xlsx</div><div class="htag">lesson {L.CODE} <span>· {L.TAG}</span></div></div>
+<div class="hdr"><div class="brand"><div class="lg">{LOGO(56)}</div>green.xlsx</div><div class="htag">{getattr(L, "HDR", "lesson " + L.CODE)} <span>· {L.TAG}</span></div></div>
 {''.join(blocks)}
 <div class="sub"><span id="subt" style="display:none"></span></div>
 <div class="prog">{''.join('<div><b></b></div>' for _ in D)}</div>
