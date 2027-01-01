@@ -43,5 +43,10 @@
   "file": "2.6.3_evaluate_formula_v3.mp4",
   "ig": "Formula giving the wrong answer? Watch Excel solve it, step by step. 👇\n\n✅ Formulas tab → Evaluate Formula\n✅ The underlined part is solved next\n✅ =B2*(1-C2)+D2 → 100*0.9+5 → 95\n✅ Bonus: select a part + F9, then Esc\n\n💬 Which Excel formula always confuses you? Comment below!\n\nLesson 2.6.3 · Evaluate Formula 🧩\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
   "threads": "Formula giving the wrong answer? Watch Excel solve it, step by step. 👇\n\n✅ Formulas tab → Evaluate Formula\n✅ The underlined part is solved next\n✅ =B2*(1-C2)+D2 → 100*0.9+5 → 95\n✅ Bonus: select a part + F9, then Esc\n\n💬 Which Excel formula always confuses you? Reply below!"
+ },
+ "2.6.4": {
+  "file": "2.6.4_level2_project_v3.mp4",
+  "ig": "Can you build this sales sheet on your own? Then you've finished Level 2. 🏆👇\n\n✅ Total = Qty × Price\n✅ VAT with a named VatRate cell\n✅ Profit = total − cost\n✅ Margin with IFERROR (no #DIV/0!)\n✅ SUM total row\n\n💬 Built it? Comment \"done\" and tell me what your shop sells!\n\nLesson 2.6.4 · Level 2 project 🏆\nFollow @green.xlsx for one easy Excel lesson every day.\n\n#excel #exceltips #learnexcel #microsoftexcel #excelformulas",
+  "threads": "Can you build this sales sheet on your own? Then you've finished Level 2. 🏆👇\n\n✅ Total = Qty × Price\n✅ VAT with a named VatRate cell\n✅ Profit = total − cost\n✅ Margin with IFERROR (no #DIV/0!)\n✅ SUM total row\n\n💬 Built it? Reply \"done\" and tell me what your shop sells!"
  }
 }

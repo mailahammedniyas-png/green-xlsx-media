@@ -96,8 +96,9 @@ def tts(text, out, speed):
     sf.write(out, a, sr)
 
 
-def bgm(dur, sr=48000):
-    t = np.arange(int(dur * sr)) / sr
+def bgm(n, sr=48000):
+    t = np.arange(n) / sr
+    dur = n / sr
     chords = [[220.0, 277.18, 329.63], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63], [196.0, 246.94, 329.63]]
     y = np.zeros_like(t)
     seg = 4.0
@@ -238,12 +239,15 @@ var FADE={FADE};
             b.close(); return
         nf = int(total * FPS)
         vid = f'{out}/video_tmp.mp4'
-        ff = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-',
-                               '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', vid], stdin=subprocess.PIPE)
-        for f in range(nf):
-            pg.evaluate(f'render({f / FPS})')
-            ff.stdin.write(pg.screenshot(type='jpeg', quality=90))
-        ff.stdin.close(); ff.wait(); b.close()
+        if os.environ.get('GX_REUSE') and os.path.exists(vid):
+            b.close()
+        else:
+            ff = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-',
+                                   '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', vid], stdin=subprocess.PIPE)
+            for f in range(nf):
+                pg.evaluate(f'render({f / FPS})')
+                ff.stdin.write(pg.screenshot(type='jpeg', quality=90))
+            ff.stdin.close(); ff.wait(); b.close()
     # audio
     sr = 48000
     mix = np.zeros(int((total + 0.5) * sr), np.float32)
@@ -254,7 +258,7 @@ var FADE={FADE};
         a = ss.resample_poly(a, sr, r).astype(np.float32)
         o = int((starts[k] + 0.4) * sr)
         mix[o:o + len(a)] += a[:len(mix) - o]
-    mix[:] += bgm(len(mix) / sr, sr)[:len(mix)]
+    mix += bgm(len(mix), sr)
     mix = mix / max(1e-9, np.abs(mix).max()) * 0.89
     sf.write(f'{out}/audio.wav', np.stack([mix, mix], 1), sr)
     final = f'{out}/green.xlsx_{L.CODE}_{L.SLUG}.mp4'
