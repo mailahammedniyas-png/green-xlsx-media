@@ -17,9 +17,14 @@
 - [ ] 3.3.1 XLOOKUP basics (find a price by code)
 - [ ] 3.3.2 XLOOKUP: not found, exact vs approximate
 - [ ] 3.3.3 VLOOKUP (for old files) & why XLOOKUP is better
+- [ ] 3.3.4 INDEX & MATCH (two-way lookup)
+- [ ] 3.3.5 Lookups + IFERROR, and lookup from another sheet
 - [ ] 3.4.1 Text: LEFT, RIGHT, MID, LEN
 - [ ] 3.4.2 Joining text: & and TEXTJOIN; TRIM, UPPER, PROPER
 - [ ] 3.4.3 TEXT function (formatting numbers & dates in text)
 - [ ] 3.5.1 Dates: TODAY, date maths, DATEDIF
 - [ ] 3.5.2 EOMONTH, WEEKDAY, NETWORKDAYS
+- [ ] 3.5.3 Time: hours worked, overtime, time formats
 - [ ] 3.6.1 Level 3 project: shop stock & sales report (IF, SUMIFS, XLOOKUP) + skill check
+
+Rule: before each new lesson, check this list and the roadmap so no topic is skipped; tick [x] when a lesson is made.
