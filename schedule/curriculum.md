@@ -28,3 +28,8 @@
 - [ ] 3.6.1 Level 3 project: shop stock & sales report (IF, SUMIFS, XLOOKUP) + skill check
 
 Rule: before each new lesson, check this list and the roadmap so no topic is skipped; tick [x] when a lesson is made.
+
+## Cover rule (approved Jan 1 2027) — every new reel
+After the full render: `python3 builder/addcover.py in.mp4 out.mp4 "LESSON X.Y.Z" "Title<br>line2" "short italic line." <sec_from_end> 560 1240`
+(pick sec_from_end so the frame shows the lesson's final result, not the comment/follow scenes; check the .cover.png, move it to covers/).
+It prints the ms to use as the IG video thumbnailOffset in Buffer. Threads: same video, no offset needed.
